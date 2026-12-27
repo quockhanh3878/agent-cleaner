@@ -1,0 +1,32 @@
+[
+  {
+    "app": "codex",
+    "id": "demo-old",
+    "parent_id": null,
+    "last_activity": "2024-01-01T00:00:00+00:00",
+    "observed_at": "2026-12-25T00:00:00+00:00",
+    "state": "inactive",
+    "pinned": false,
+    "pending": false,
+    "open_pr": false,
+    "dirty": false,
+    "remote": false,
+    "sync": false,
+    "unknown": false
+  },
+  {
+    "app": "codex",
+    "id": "demo-pinned",
+    "parent_id": null,
+    "last_activity": "2024-01-01T00:00:00+00:00",
+    "observed_at": "2026-12-25T00:00:00+00:00",
+    "state": "inactive",
+    "pinned": true,
+    "pending": false,
+    "open_pr": false,
+    "dirty": false,
+    "remote": false,
+    "sync": false,
+    "unknown": false
+  }
+]
